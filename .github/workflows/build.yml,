@@ -17,5 +17,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: EventPortal-jar
-          path: target/EventPortal-1.6.0.jar
-          
+          path: target/*.jar
