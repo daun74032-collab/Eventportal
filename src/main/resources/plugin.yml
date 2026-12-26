@@ -1,0 +1,29 @@
+name: EventPortal
+version: 1.6.0
+main: com.example.eventportal.EventPortalPlugin
+softdepend: [Multiverse-Core]
+commands:
+  event:
+    description: Телепортация на ивент и управление им
+    usage: /event [leave|startall|reload|setspawn|setreturn|bindworld|игрок]
+    aliases: [eventportal]
+    permission: eventportal.use
+  rg:
+    description: Приват регионов деревянным топором
+    usage: /rg <claim|delete|info|list|addmember|removemember> [имя] [игрок]
+    aliases: [region, eventrg]
+    permission: eventportal.rg
+
+permissions:
+  eventportal.use:
+    description: Доступ к команде /event (по умолчанию для всех игроков)
+    default: true
+  eventportal.admin:
+    description: Админские права EventPortal (startall, reload, setspawn, setreturn, bindworld, телепорт других)
+    default: op
+  eventportal.rg:
+    description: Доступ к команде /rg и выделению топором (только OP)
+    default: op
+  eventportal.rg.bypass:
+    description: Обход защиты приватов (только OP)
+    default: op

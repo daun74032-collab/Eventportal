@@ -1,0 +1,40 @@
+event:
+  # Имя мира ивента (можно создать через Multiverse-Core или задать через /event bindworld <мир>)
+  world: "event_world"
+  # Если задано, /event будет работать только из указанного мира (оставьте пустым "" для любого мира)
+  required-from-world: ""
+  # Если true и мир не загружен, плагин попробует загрузить его через Multiverse-Core (если установлен)
+  use-multiverse-load: true
+  # Команды, которые автоматически выполнятся от консоли при переносе игрока (плейсхолдер %player% и %world%)
+  on-join-commands: []
+  spawn:
+    x: 0.5
+    y: 100.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+  clear-inventory: true
+  invisibility-seconds: 600
+  armor:
+    helmet: "IRON_HELMET"
+    chestplate: "IRON_CHESTPLATE"
+    leggings: "IRON_LEGGINGS"
+    boots: "IRON_BOOTS"
+  food:
+    material: "COOKED_BEEF"
+    amount: 16
+
+return:
+  world: "world"
+  spawn:
+    x: 0.5
+    y: 65.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+regions:
+  wand-material: "WOODEN_AXE"
+  max-regions-per-player: 3
+  max-volume: 100000
+  allow-overlap: false
